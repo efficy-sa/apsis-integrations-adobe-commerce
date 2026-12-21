@@ -3,10 +3,11 @@
  
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL%202.0-brightgreen.svg)](LICENSE)
 
-This integration is provided as-is, free of charge, and without any warranty. It is open-source so the community can further enhance and maintain it.
+> ⚠️ **This integration is no longer supported or maintained by Apsis.**
+> It is provided as-is, as open source, without warranty or support — including for existing users. Apsis will not answer support requests, fix bugs or release new versions. The repository is archived and read-only; you're welcome to fork it and adapt it under its licence.
 
 ## 📢 About This Integration
-This repository contains the code and resources to integrate APSIS One with Adobe Commerce / Magento. APSIS is no longer actively maintaining it, but does encourage the community to contribute and improve it.
+This repository contains the code and resources to integrate APSIS One with Adobe Commerce / Magento.
 
 ## 🚀 Getting Started
 Looking for guidance on how to use this integration?<br />
@@ -17,12 +18,6 @@ Looking for guidance on how to use this integration?<br />
 Interested in exploring what APSIS One can do?  
 👉 [Click here to set up a free trial account](https://apsis.com/freetrial)
 
-
-## 💡 Contributing
-We welcome community contributions! Feel free to submit issues, pull requests, or suggestions to help improve this integration.
-
-## 🤝 Support
-This integration is provided as-is, with no support or guarantees. For any issues, please use the GitHub Issues section.
 
 ---
 
@@ -75,15 +70,9 @@ $ composer update apsis/module-one:~2.0
 ```
 If you do not use composer, ensure that you also load any dependencies that this module has.
 
-## Support
+## Documentation
 
 Full support documentation and setup guides available [here](https://help.apsis.one/en/).
-
-## Contribution
-
-You are welcome to contribute to our APSIS One integration module for Magento 2. You can either:
-- Report a bug: Create a [GitHub issue](https://github.com/ApsisInternational/module-one/issues/new) including detailed description, steps to reproduce issue, Magento version including edition and module version number.
-- To request a feature: Please contact us through [support](https://www.apsis.com/services/support)
 
 ## Internal Docs
 [Documentation](https://efficy-my.sharepoint.com/:w:/p/aqa/EYmCpcUADPxAnH9SLlkiwRMBOJC_VtqpLQ5lbcSTNnInnQ?e=5bSRe1)
